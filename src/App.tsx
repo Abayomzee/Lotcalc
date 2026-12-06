@@ -57,7 +57,7 @@ const number = (value: number, digits = 2) =>
 function App() {
   const [theme, setTheme] = useState<Theme>(() => {
     const saved = localStorage.getItem("tradecalc-theme");
-    return saved === "dark" ? "dark" : "light";
+    return saved === "light" ? "light" : "dark";
   });
   const [accountCurrency, setAccountCurrency] = useState("USD");
   const [balance, setBalance] = useState("5000");
