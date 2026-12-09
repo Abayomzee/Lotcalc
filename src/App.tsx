@@ -62,13 +62,13 @@ function App() {
   const [accountCurrency, setAccountCurrency] = useState("USD");
   const [balance, setBalance] = useState("5000");
   const [riskMode, setRiskMode] = useState<RiskMode>("percentage");
-  const [riskValue, setRiskValue] = useState("1");
-  const [stopLoss, setStopLoss] = useState("20");
-  const [instrumentSearch, setInstrumentSearch] = useState("EURUSD");
-  const [selectedSymbol, setSelectedSymbol] = useState("EURUSD");
+  const [riskValue, setRiskValue] = useState("");
+  const [stopLoss, setStopLoss] = useState("");
+  const [instrumentSearch, setInstrumentSearch] = useState("");
+  const [selectedSymbol, setSelectedSymbol] = useState("");
   const [dropdownOpen, setDropdownOpen] = useState(false);
   const [assetFilter, setAssetFilter] = useState<"All" | AssetClass>("All");
-  const [rr, setRr] = useState("2");
+  const [rr, setRr] = useState("");
   const [rate, setRate] = useState<number | null>(null);
   const [rateSource, setRateSource] = useState<RateSource | null>(null);
   const [rateTimestamp, setRateTimestamp] = useState("");
@@ -323,6 +323,7 @@ function App() {
                     {riskMode === "percentage" ? "%" : accountCurrency}
                   </span>
                   <input
+                    placeholder="1"
                     type="number"
                     min="0"
                     step="any"
@@ -493,6 +494,7 @@ function App() {
               <div className="rr-input">
                 <span>1 :</span>
                 <input
+                  placeholder="2"
                   type="number"
                   min="0.01"
                   step="0.1"
