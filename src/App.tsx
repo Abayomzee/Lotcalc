@@ -215,7 +215,7 @@ function App() {
             <Activity size={19} />
           </span>
           <span>
-            Trade<span className="brand-accent">Calc</span>
+            Lot<span className="brand-accent">Calc</span>
           </span>
         </a>
         <div className="topbar-right">
